@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REREAD-MSB-SEONGSIM-LOWER-20",
+  "slug": "myeongsimbogam-seongsim-lower-20",
+  "parent_map": "learn/reread/read/myeongsimbogam/seongsim-lower",
+  "cover": "assets/reread/myeongsimbogam-seongsim-lower-20-cover.webp",
+  "marker": "REREAD_MSB_SEONGSIM_LOWER_020_V1_20261129",
+  "job_id": "REREAD-MSB-SEONGSIM-LOWER-020-V1-20261129-001"
+}
