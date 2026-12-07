@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REREAD-MSB-SEONGSIM-UPPER-48",
+  "slug": "myeongsimbogam-seongsim-upper-48",
+  "parent_map": "learn/reread/read/myeongsimbogam/seongsim-upper",
+  "cover": "assets/reread/myeongsimbogam-seongsim-upper-48-cover.webp",
+  "marker": "REREAD_MSB_SEONGSIM_UPPER_048_PUBLIC15_V1_20261207",
+  "job_id": "REREAD-MSB-SEONGSIM-UPPER-048-PUBLIC15-V1-20261207-001"
+}
