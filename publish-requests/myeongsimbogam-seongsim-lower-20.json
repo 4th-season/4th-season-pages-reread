@@ -1,10 +1,45 @@
 {
-  "schema": "4th-season.public-article-request/v1",
-  "operation": "CONTENT_ADD",
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
   "article_id": "REREAD-MSB-SEONGSIM-LOWER-20",
   "slug": "myeongsimbogam-seongsim-lower-20",
   "parent_map": "learn/reread/read/myeongsimbogam/seongsim-lower",
-  "cover": "assets/reread/myeongsimbogam-seongsim-lower-20-cover.webp",
-  "marker": "REREAD_MSB_SEONGSIM_LOWER_020_V1_20261129",
-  "job_id": "REREAD-MSB-SEONGSIM-LOWER-020-V1-20261129-001"
+  "source_repo": "4th-season/4th-season-pages-reread",
+  "marker": "REREAD_MSB_SEONGSIM_LOWER_020_R2_20261216",
+  "job_id": "REREAD-MSB-SEONGSIM-LOWER-020-R2-20261216-001",
+  "cover": "assets/reread/revisions/myeongsimbogam-seongsim-lower-20/REREAD-MSB-SEONGSIM-LOWER-020-R2-20261216-001/cover.webp",
+  "release_guard": {
+    "expected_registered": true,
+    "locked": {
+      "article_id": "REREAD-MSB-SEONGSIM-LOWER-20",
+      "canonical_path": "/myeongsimbogam-seongsim-lower-20",
+      "physical_path": "myeongsimbogam-seongsim-lower-20.html",
+      "parent_map": "learn/reread/read/myeongsimbogam/seongsim-lower"
+    },
+    "expected_article_blob_sha": "22fcbf31aeaca6f23d43fa69ac352ed35f94b6be",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca"
+  },
+  "content": {
+    "html": "revisions/myeongsimbogam-seongsim-lower-20/REREAD-MSB-SEONGSIM-LOWER-020-R2-20261216-001.html",
+    "html_sha256": "6edbe6e5432ce9fc270faf2f37e03c4c36a784262ad4752837741637ace239cc",
+    "h1": "[명심보감] 성심편 하 20장 갈시일적 뜻 - 필요한 한 방울과 지나친 한 잔은 왜 다를까",
+    "h1_count": 1,
+    "h2_max": 8,
+    "assets": [
+      {
+        "path": "assets/reread/revisions/myeongsimbogam-seongsim-lower-20/REREAD-MSB-SEONGSIM-LOWER-020-R2-20261216-001/cover.webp",
+        "sha256": "c231268041a597fa14fe024ee9354fbd9d6d3587e87a622087ff07ac3a619f5d",
+        "bytes": 21286
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
 }
